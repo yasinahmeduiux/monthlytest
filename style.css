@@ -1,0 +1,192 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Inter, sans-serif;
+}
+
+body {
+  background: #f4f6f9;
+  color: #111827;
+}
+
+.container {
+  width: 1200px;
+  margin: 40px auto;
+}
+
+/* Top */
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.topbar h3 {
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.status {
+  background: #e6f4ea;
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+.export-btn {
+  background: #4f46e5;
+  color: white;
+  padding: 10px 18px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+
+/* Header */
+.header {
+  margin: 20px 0;
+}
+
+.header h1 {
+  font-size: 28px;
+}
+
+.header p {
+  color: #6b7280;
+}
+
+/* Section */
+.section-title {
+  margin: 30px 0 15px;
+  font-size: 13px;
+}
+
+.green { color: #16a34a; }
+.red { color: #dc2626; }
+
+/* Grid */
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  margin-top: 20px;
+}
+
+/* Cards */
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.dark {
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  color: white;
+}
+
+.red-card {
+  background: #dc2626;
+  color: white;
+}
+
+/* Text */
+.label {
+  font-size: 12px;
+  color: #6b7280;
+}
+
+h2 {
+  margin-top: 8px;
+}
+
+.small {
+  font-size: 12px;
+  opacity: 0.7;
+}
+
+/* Badge */
+.badge {
+  float: right;
+  font-size: 11px;
+  padding: 4px 8px;
+  border-radius: 10px;
+}
+
+.badge.green {
+  background: #dcfce7;
+  color: #16a34a;
+}
+
+.badge.red {
+  background: #fecaca;
+  color: #dc2626;
+}
+
+/* Tags */
+.tag {
+  font-size: 11px;
+  padding: 4px 8px;
+  border-radius: 10px;
+  display: inline-block;
+  margin-top: 10px;
+}
+
+.tag.red { background: #fee2e2; color: #dc2626; }
+.tag.blue { background: #dbeafe; color: #2563eb; }
+
+/* Progress */
+.progress {
+  height: 6px;
+  background: rgba(255,255,255,0.3);
+  border-radius: 10px;
+  margin-top: 10px;
+}
+
+.progress .bar {
+  width: 40%;
+  height: 100%;
+  background: white;
+  border-radius: 10px;
+}
+
+/* Table */
+.table-card table {
+  width: 100%;
+  margin-top: 15px;
+  border-collapse: collapse;
+}
+
+table th {
+  text-align: left;
+  font-size: 12px;
+  color: #6b7280;
+  padding-bottom: 10px;
+}
+
+table td {
+  padding: 12px 0;
+  font-size: 14px;
+}
+
+.status.paid {
+  background: #dcfce7;
+  color: #16a34a;
+  padding: 4px 8px;
+  border-radius: 8px;
+}
+
+.red-text {
+  color: #dc2626;
+}
+
+.blue {
+  color: #2563eb;
+}

@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Payroll Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <!-- Header -->
+  <div class="topbar">
+    <h3>MONTHLY OVERVIEW</h3>
+
+    <div class="top-actions">
+      <span class="status">● System Online</span>
+      <button class="export-btn">Export All</button>
+    </div>
+  </div>
+
+  <!-- Title -->
+  <div class="header">
+    <h1>Payroll Records</h1>
+    <p>Comprehensive view of your monthly earnings and deductions</p>
+  </div>
+
+  <!-- Earnings -->
+  <h4 class="section-title green">EARNINGS OVERVIEW</h4>
+
+  <div class="grid-3">
+
+    <div class="card">
+      <span class="badge green">+5% Growth</span>
+      <p class="label">Gross Salary</p>
+      <h2>৳••••••</h2>
+    </div>
+
+    <div class="card dark">
+      <p class="small">Annual Insights</p>
+      <div class="row">
+        <span>Yearly Total</span>
+        <strong>৳••••••</strong>
+      </div>
+      <div class="row">
+        <span>Lifetime</span>
+        <strong class="green-text">৳••••••</strong>
+      </div>
+    </div>
+
+    <div class="card">
+      <p class="label">Estimated Net Pay</p>
+      <h2 class="blue">৳••••••</h2>
+      <small>After current month deductions</small>
+    </div>
+
+  </div>
+
+  <!-- Deductions -->
+  <h4 class="section-title red">DEDUCTIONS OVERVIEW</h4>
+
+  <div class="grid-3">
+
+    <div class="card red-card">
+      <span class="badge red">16% of Gross</span>
+      <p class="label">Total Deductions</p>
+      <h2>৳••••••</h2>
+
+      <div class="progress">
+        <div class="bar"></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <p class="label">Income Tax</p>
+      <h2>৳••••••</h2>
+      <span class="tag red">Monthly</span>
+    </div>
+
+    <div class="card">
+      <p class="label">Provident Fund</p>
+      <h2>৳••••••</h2>
+      <span class="tag blue">Employee Contribution</span>
+    </div>
+
+  </div>
+
+  <!-- Tables -->
+  <div class="grid-2">
+
+    <div class="card table-card">
+      <div class="table-header">
+        <h4>Recent Payslips</h4>
+        <span>View All</span>
+      </div>
+
+      <table>
+        <tr>
+          <th>Month</th>
+          <th>Net Salary</th>
+          <th>Status</th>
+        </tr>
+
+        <tr>
+          <td>Apr 2026</td>
+          <td>৳••••••</td>
+          <td><span class="status paid">Paid</span></td>
+        </tr>
+
+        <tr>
+          <td>Mar 2026</td>
+          <td>৳••••••</td>
+          <td><span class="status paid">Paid</span></td>
+        </tr>
+      </table>
+    </div>
+
+    <div class="card table-card">
+      <div class="table-header">
+        <h4>Recent Deductions</h4>
+        <span>View All</span>
+      </div>
+
+      <table>
+        <tr>
+          <th>Date</th>
+          <th>Description</th>
+          <th>Amount</th>
+        </tr>
+
+        <tr>
+          <td>10 Apr 26</td>
+          <td>Income tax</td>
+          <td class="red-text">৳••••••</td>
+        </tr>
+
+        <tr>
+          <td>10 Apr 26</td>
+          <td>Lunch cost</td>
+          <td class="red-text">৳••••••</td>
+        </tr>
+      </table>
+    </div>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
